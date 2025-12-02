@@ -1,0 +1,39 @@
+{
+  "name": "img-scanner",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "build": {
+    "appId": "com.imgscanner.app",
+    "productName": "违规图片扫描器",
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": "nsis"
+    },
+    "files": [
+      "**/*",
+      "!dist/*"
+    ],
+    "extraResources": [
+      "tessdata"
+    ]
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "electron": "^22.3.27",
+    "electron-builder": "^26.0.12"
+  },
+  "dependencies": {
+    "tesseract.js": "^6.0.1"
+  }
+}
