@@ -1,12 +1,11 @@
 {
   "name": "img-scanner",
-  "version": "1.0.0",
-  "description": "",
+  "version": "2.0.0",
+  "description": "违规图片扫描器 - 支持百度OCR/Tesseract",
   "main": "main.js",
   "scripts": {
     "start": "electron .",
-    "build": "electron-builder",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "electron-builder"
   },
   "build": {
     "appId": "com.imgscanner.app",
@@ -19,10 +18,8 @@
     },
     "files": [
       "**/*",
-      "!dist/*"
-    ],
-    "extraResources": [
-      "tessdata"
+      "!dist/*",
+      "!tessdata/*"
     ]
   },
   "keywords": [],
@@ -34,6 +31,7 @@
     "electron-builder": "^26.0.12"
   },
   "dependencies": {
-    "tesseract.js": "^6.0.1"
+    "axios": "^1.6.2",
+    "tesseract.js": "^5.1.1"
   }
 }
